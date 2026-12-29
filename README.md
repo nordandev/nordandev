@@ -1,16 +1,16 @@
 <h1 align="center">
-  <img src="assets/nordan.svg" alt="\nordandev" width="440">
+  <img src="assets/nordandev-wordmark.svg" alt="\nordandev" width="440">
 </h1>
 
 <p align="center">We build open-source apps in Rust and Swift.</p>
 
 <p align="center">
-  <a href="https://windowcraft.dev/"><img src="assets/website.svg" alt="Visit website"></a>
-  <a href="https://windowcraft.dev/downloads/"><img src="assets/downloads.svg" alt="Download apps"></a>
-  <a href="https://windowcraft.dev/docs/"><img src="assets/docs.svg" alt="Read docs"></a>
-  <a href="https://windowcraft.dev/#support"><img src="assets/support.svg" alt="Get support"></a><br>
-  <a href="https://discord.gg/eDPJXFhTNN"><img src="assets/discord.svg" alt="Join Discord"></a>
-  <a href="https://ko-fi.com/nordandev"><img src="assets/ko-fi.svg" alt="Support Nordan on Ko-fi"></a>
+  <a href="https://windowcraft.dev/"><img src="assets/badges/website.svg" alt="Visit website"></a>
+  <a href="https://windowcraft.dev/downloads/"><img src="assets/badges/downloads.svg" alt="Download apps"></a>
+  <a href="https://windowcraft.dev/docs/"><img src="assets/badges/docs.svg" alt="Read docs"></a>
+  <a href="https://windowcraft.dev/#support"><img src="assets/badges/support.svg" alt="Get support"></a><br>
+  <a href="https://discord.gg/eDPJXFhTNN"><img src="assets/badges/discord.svg" alt="Join Discord"></a>
+  <a href="https://ko-fi.com/nordandev"><img src="assets/badges/ko-fi.svg" alt="Support Nordan on Ko-fi"></a>
 </p>
 
 ## Desktop apps
