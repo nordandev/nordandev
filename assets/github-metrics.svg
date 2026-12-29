@@ -1,7 +1,7 @@
 <!-- Made by Nordan -->
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="725" viewBox="0 0 600 725" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="523" viewBox="0 0 600 523" role="img" aria-labelledby="title description">
   <title id="title">Nordan on GitHub</title>
-  <desc id="description">159 contributions on 34 days in the last year. The longest streak was 10 days.</desc>
+  <desc id="description">157 contributions on 32 days since Nov 2, 2026. The longest streak was 10 days.</desc>
   <style>
     svg { font: 16px "Segoe UI", Arial, sans-serif; color: #57606a; fill: currentColor }
     .heading { font-size: 18px; fill: #0969da }
@@ -19,9 +19,9 @@
   </defs>
   <image x="24" y="17" width="32" height="32" clip-path="url(#avatar)" href="data:image/png;base64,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"/>
   <text x="66" y="41" class="heading name">Nordan</text>
-  <text x="24" y="70">Joined GitHub in Sep 2026</text>
+  <text x="24" y="70">First public commit on Nov 2, 2026</text>
   <g><title>Last 14 days</title><rect x="328" y="27" width="14" height="14" rx="3" class="l0"/><rect x="346" y="27" width="14" height="14" rx="3" class="l0"/><rect x="364" y="27" width="14" height="14" rx="3" class="l1"/><rect x="382" y="27" width="14" height="14" rx="3" class="l2"/><rect x="400" y="27" width="14" height="14" rx="3" class="l1"/><rect x="418" y="27" width="14" height="14" rx="3" class="l1"/><rect x="436" y="27" width="14" height="14" rx="3" class="l4"/><rect x="454" y="27" width="14" height="14" rx="3" class="l1"/><rect x="472" y="27" width="14" height="14" rx="3" class="l2"/><rect x="490" y="27" width="14" height="14" rx="3" class="l1"/><rect x="508" y="27" width="14" height="14" rx="3" class="l0"/><rect x="526" y="27" width="14" height="14" rx="3" class="l0"/><rect x="544" y="27" width="14" height="14" rx="3" class="l1"/><rect x="562" y="27" width="14" height="14" rx="3" class="l1"/></g>
-  <text x="328" y="70">159 contributions in the last year</text>
+  <text x="328" y="70">157 contributions over 58 days</text>
   <g transform="translate(24 114)">
     <path d="M1 9h3l3-7 3 12 2-5h3" transform="translate(0 -14) scale(1.15)" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
     <text class="heading" x="27">Activity</text>
@@ -31,404 +31,83 @@
     <text y="96">Issues opened<tspan x="247" text-anchor="end" class="value">0</tspan></text>
   </g>
   <g transform="translate(328 114)">
-    <path d="M8 5a3 3 0 1 1-6 0 3 3 0 1 1 6 0M1 14v-1a4 4 0 0 1 8 0v1M11 2a3 3 0 0 1 0 6m1 2q3 0 3 4" transform="translate(0 -14) scale(1.15)" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
-    <text class="heading" x="27">Community</text>
-    <text y="27">Followers<tspan x="247" text-anchor="end" class="value">1</tspan></text>
-    <text y="50">Following<tspan x="247" text-anchor="end" class="value">0</tspan></text>
-    <text y="73">Repositories starred<tspan x="247" text-anchor="end" class="value">6</tspan></text>
-    <text y="96">Public gists<tspan x="247" text-anchor="end" class="value">0</tspan></text>
-  </g>
-  <g transform="translate(24 250)">
     <path d="M3 13V3q0-2 2-2h8v13h-2M3 13q0-2 2-2h8M3 13q0 2 2 2h1M6 4v4" transform="translate(0 -14) scale(1.15)" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
     <text class="heading" x="27">Repositories</text>
     <text y="27">Public repositories<tspan x="247" text-anchor="end" class="value">6</tspan></text>
     <text y="50">Releases<tspan x="247" text-anchor="end" class="value">43</tspan></text>
+    <text y="73">Stars<tspan x="247" text-anchor="end" class="value">19</tspan></text>
+    <text y="96">Forks<tspan x="247" text-anchor="end" class="value">1</tspan></text>
   </g>
-  <g transform="translate(328 250)">
-    <path d="M8 1l2.2 4.5 5 .7-3.6 3.5.8 5L8 12.3l-4.4 2.4.8-5L.8 6.2l5-.7z" transform="translate(0 -14) scale(1.15)" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
-    <text class="heading" x="27">Project stats</text>
-    <text y="27">Stars<tspan x="247" text-anchor="end" class="value">19</tspan></text>
-    <text y="50">Forks<tspan x="247" text-anchor="end" class="value">1</tspan></text>
-  </g>
-  <g transform="translate(24 351)">
+  <g transform="translate(24 251)">
     <path d="M2 3h12v11H2zM5 1v4m6-4v4M2 7h12" transform="translate(0 -14) scale(1.15)" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
     <text class="heading" x="27">Contribution calendar</text>
   </g>
-  <g transform="translate(328 351)">
+  <g transform="translate(328 251)">
     <path d="M8 1q5 4 5 9a5 5 0 0 1-10 0q0-3 2-5l1 3q3-3 2-7z" transform="translate(0 -14) scale(1.15)" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
     <text class="heading" x="27">Daily activity</text>
     <text y="27">Current streak<tspan x="247" text-anchor="end" class="value">2 days</tspan></text>
     <text y="50">Longest streak<tspan x="247" text-anchor="end" class="value">10 days</tspan></text>
-    <text y="73">Active days<tspan x="247" text-anchor="end" class="value">34</tspan></text>
+    <text y="73">Active days<tspan x="247" text-anchor="end" class="value">32</tspan></text>
     <text y="96">Most in a day<tspan x="247" text-anchor="end" class="value">22</tspan></text>
-    <text y="119">Daily average<tspan x="247" text-anchor="end" class="value">0.43</tspan></text>
+    <text y="119">Daily average<tspan x="247" text-anchor="end" class="value">2.71</tspan></text>
   </g>
-  <g><use href="#empty" x="81" y="394"/>
-    <use href="#empty" x="72" y="399"/>
-    <use href="#empty" x="63" y="404"/>
-    <use href="#empty" x="54" y="409"/>
-    <use href="#empty" x="45" y="414"/>
-    <use href="#empty" x="36" y="419"/>
-    <use href="#empty" x="27" y="424"/>
-    <use href="#empty" x="90" y="399"/>
-    <use href="#empty" x="81" y="404"/>
-    <use href="#empty" x="72" y="409"/>
-    <use href="#empty" x="63" y="414"/>
-    <use href="#empty" x="54" y="419"/>
-    <use href="#empty" x="45" y="424"/>
-    <use href="#empty" x="36" y="429"/>
-    <use href="#empty" x="99" y="404"/>
-    <use href="#empty" x="90" y="409"/>
-    <use href="#empty" x="81" y="414"/>
-    <use href="#empty" x="72" y="419"/>
-    <use href="#empty" x="63" y="424"/>
-    <use href="#empty" x="54" y="429"/>
-    <use href="#empty" x="45" y="434"/>
-    <use href="#empty" x="108" y="409"/>
-    <use href="#empty" x="99" y="414"/>
-    <use href="#empty" x="90" y="419"/>
-    <use href="#empty" x="81" y="424"/>
-    <use href="#empty" x="72" y="429"/>
-    <use href="#empty" x="63" y="434"/>
-    <use href="#empty" x="54" y="439"/>
-    <use href="#empty" x="117" y="414"/>
-    <use href="#empty" x="108" y="419"/>
-    <use href="#empty" x="99" y="424"/>
-    <use href="#empty" x="90" y="429"/>
-    <use href="#empty" x="81" y="434"/>
-    <use href="#empty" x="72" y="439"/>
-    <use href="#empty" x="63" y="444"/>
-    <use href="#empty" x="126" y="419"/>
-    <use href="#empty" x="117" y="424"/>
-    <use href="#empty" x="108" y="429"/>
-    <use href="#empty" x="99" y="434"/>
-    <use href="#empty" x="90" y="439"/>
-    <use href="#empty" x="81" y="444"/>
-    <use href="#empty" x="72" y="449"/>
-    <use href="#empty" x="135" y="424"/>
-    <use href="#empty" x="126" y="429"/>
-    <use href="#empty" x="117" y="434"/>
-    <use href="#empty" x="108" y="439"/>
-    <use href="#empty" x="99" y="444"/>
-    <use href="#empty" x="90" y="449"/>
-    <use href="#empty" x="81" y="454"/>
-    <use href="#empty" x="144" y="429"/>
-    <use href="#empty" x="135" y="434"/>
-    <use href="#empty" x="126" y="439"/>
-    <use href="#empty" x="117" y="444"/>
-    <use href="#empty" x="108" y="449"/>
-    <use href="#empty" x="99" y="454"/>
-    <use href="#empty" x="90" y="459"/>
-    <use href="#empty" x="153" y="434"/>
-    <use href="#empty" x="144" y="439"/>
-    <use href="#empty" x="135" y="444"/>
-    <use href="#empty" x="126" y="449"/>
-    <use href="#empty" x="117" y="454"/>
-    <use href="#empty" x="108" y="459"/>
-    <use href="#empty" x="99" y="464"/>
-    <use href="#empty" x="162" y="439"/>
-    <use href="#empty" x="153" y="444"/>
-    <use href="#empty" x="144" y="449"/>
-    <use href="#empty" x="135" y="454"/>
-    <use href="#empty" x="126" y="459"/>
-    <use href="#empty" x="117" y="464"/>
-    <use href="#empty" x="108" y="469"/>
-    <use href="#empty" x="171" y="444"/>
-    <use href="#empty" x="162" y="449"/>
-    <use href="#empty" x="153" y="454"/>
-    <use href="#empty" x="144" y="459"/>
-    <use href="#empty" x="135" y="464"/>
-    <use href="#empty" x="126" y="469"/>
-    <use href="#empty" x="117" y="474"/>
-    <use href="#empty" x="180" y="449"/>
-    <use href="#empty" x="171" y="454"/>
-    <use href="#empty" x="162" y="459"/>
-    <use href="#empty" x="153" y="464"/>
-    <use href="#empty" x="144" y="469"/>
-    <use href="#empty" x="135" y="474"/>
-    <use href="#empty" x="126" y="479"/>
-    <use href="#empty" x="189" y="454"/>
-    <use href="#empty" x="180" y="459"/>
-    <use href="#empty" x="171" y="464"/>
-    <use href="#empty" x="162" y="469"/>
-    <use href="#empty" x="153" y="474"/>
-    <use href="#empty" x="144" y="479"/>
-    <use href="#empty" x="135" y="484"/>
-    <use href="#empty" x="198" y="459"/>
-    <use href="#empty" x="189" y="464"/>
-    <use href="#empty" x="180" y="469"/>
-    <use href="#empty" x="171" y="474"/>
-    <use href="#empty" x="162" y="479"/>
-    <use href="#empty" x="153" y="484"/>
-    <use href="#empty" x="144" y="489"/>
-    <use href="#empty" x="207" y="464"/>
-    <use href="#empty" x="198" y="469"/>
-    <use href="#empty" x="189" y="474"/>
-    <use href="#empty" x="180" y="479"/>
-    <use href="#empty" x="171" y="484"/>
-    <use href="#empty" x="162" y="489"/>
-    <use href="#empty" x="153" y="494"/>
-    <use href="#empty" x="216" y="469"/>
-    <use href="#empty" x="207" y="474"/>
-    <use href="#empty" x="198" y="479"/>
-    <use href="#empty" x="189" y="484"/>
-    <use href="#empty" x="180" y="489"/>
-    <use href="#empty" x="171" y="494"/>
-    <use href="#empty" x="162" y="499"/>
-    <use href="#empty" x="225" y="474"/>
-    <use href="#empty" x="216" y="479"/>
-    <use href="#empty" x="207" y="484"/>
-    <use href="#empty" x="198" y="489"/>
-    <use href="#empty" x="189" y="494"/>
-    <use href="#empty" x="180" y="499"/>
-    <use href="#empty" x="171" y="504"/>
-    <use href="#empty" x="234" y="479"/>
-    <use href="#empty" x="225" y="484"/>
-    <use href="#empty" x="216" y="489"/>
-    <use href="#empty" x="207" y="494"/>
-    <use href="#empty" x="198" y="499"/>
-    <use href="#empty" x="189" y="504"/>
-    <use href="#empty" x="180" y="509"/>
-    <use href="#empty" x="243" y="484"/>
-    <use href="#empty" x="234" y="489"/>
-    <use href="#empty" x="225" y="494"/>
-    <use href="#empty" x="216" y="499"/>
-    <use href="#empty" x="207" y="504"/>
-    <use href="#empty" x="198" y="509"/>
-    <use href="#empty" x="189" y="514"/>
-    <use href="#empty" x="252" y="489"/>
-    <use href="#empty" x="243" y="494"/>
-    <use href="#empty" x="234" y="499"/>
-    <use href="#empty" x="225" y="504"/>
-    <use href="#empty" x="216" y="509"/>
-    <use href="#empty" x="207" y="514"/>
-    <use href="#empty" x="198" y="519"/>
-    <use href="#empty" x="261" y="494"/>
-    <use href="#empty" x="252" y="499"/>
-    <use href="#empty" x="243" y="504"/>
-    <use href="#empty" x="234" y="509"/>
-    <use href="#empty" x="225" y="514"/>
-    <use href="#empty" x="216" y="519"/>
-    <use href="#empty" x="207" y="524"/>
-    <use href="#empty" x="270" y="499"/>
-    <use href="#empty" x="261" y="504"/>
-    <use href="#empty" x="252" y="509"/>
-    <use href="#empty" x="243" y="514"/>
-    <use href="#empty" x="234" y="519"/>
-    <use href="#empty" x="225" y="524"/>
-    <use href="#empty" x="216" y="529"/>
-    <use href="#empty" x="279" y="504"/>
-    <use href="#empty" x="270" y="509"/>
-    <use href="#empty" x="261" y="514"/>
-    <use href="#empty" x="252" y="519"/>
-    <use href="#empty" x="243" y="524"/>
-    <use href="#empty" x="234" y="529"/>
-    <use href="#empty" x="225" y="534"/>
-    <use href="#empty" x="288" y="509"/>
-    <use href="#empty" x="279" y="514"/>
-    <use href="#empty" x="270" y="519"/>
-    <use href="#empty" x="261" y="524"/>
-    <use href="#empty" x="252" y="529"/>
-    <use href="#empty" x="243" y="534"/>
-    <use href="#empty" x="234" y="539"/>
-    <use href="#empty" x="297" y="514"/>
-    <use href="#empty" x="288" y="519"/>
-    <use href="#empty" x="279" y="524"/>
-    <use href="#empty" x="270" y="529"/>
-    <use href="#empty" x="261" y="534"/>
-    <use href="#empty" x="252" y="539"/>
-    <use href="#empty" x="243" y="544"/>
-    <use href="#empty" x="306" y="519"/>
-    <use href="#empty" x="297" y="524"/>
-    <use href="#empty" x="288" y="529"/>
-    <use href="#empty" x="279" y="534"/>
-    <use href="#empty" x="270" y="539"/>
-    <use href="#empty" x="261" y="544"/>
-    <use href="#empty" x="252" y="549"/>
-    <use href="#empty" x="315" y="524"/>
-    <use href="#empty" x="306" y="529"/>
-    <use href="#empty" x="297" y="534"/>
-    <use href="#empty" x="288" y="539"/>
-    <use href="#empty" x="279" y="544"/>
-    <use href="#empty" x="270" y="549"/>
-    <use href="#empty" x="261" y="554"/>
-    <use href="#empty" x="324" y="529"/>
-    <use href="#empty" x="315" y="534"/>
-    <use href="#empty" x="306" y="539"/>
-    <use href="#empty" x="297" y="544"/>
-    <use href="#empty" x="288" y="549"/>
-    <use href="#empty" x="279" y="554"/>
-    <use href="#empty" x="270" y="559"/>
-    <use href="#empty" x="333" y="534"/>
-    <use href="#empty" x="324" y="539"/>
-    <use href="#empty" x="315" y="544"/>
-    <use href="#empty" x="306" y="549"/>
-    <use href="#empty" x="297" y="554"/>
-    <use href="#empty" x="288" y="559"/>
-    <use href="#empty" x="279" y="564"/>
-    <use href="#empty" x="342" y="539"/>
-    <use href="#empty" x="333" y="544"/>
-    <use href="#empty" x="324" y="549"/>
-    <use href="#empty" x="315" y="554"/>
-    <use href="#empty" x="306" y="559"/>
-    <use href="#empty" x="297" y="564"/>
-    <use href="#empty" x="288" y="569"/>
-    <use href="#empty" x="351" y="544"/>
-    <use href="#empty" x="342" y="549"/>
-    <use href="#empty" x="333" y="554"/>
-    <use href="#empty" x="324" y="559"/>
-    <use href="#empty" x="315" y="564"/>
-    <use href="#empty" x="306" y="569"/>
-    <use href="#empty" x="297" y="574"/>
-    <use href="#empty" x="360" y="549"/>
-    <use href="#empty" x="351" y="554"/>
-    <use href="#empty" x="342" y="559"/>
-    <use href="#empty" x="333" y="564"/>
-    <use href="#empty" x="324" y="569"/>
-    <use href="#empty" x="315" y="574"/>
-    <use href="#empty" x="306" y="579"/>
-    <use href="#empty" x="369" y="554"/>
-    <use href="#empty" x="360" y="559"/>
-    <use href="#empty" x="351" y="564"/>
-    <use href="#empty" x="342" y="569"/>
-    <use href="#empty" x="333" y="574"/>
-    <use href="#empty" x="324" y="579"/>
-    <use href="#empty" x="315" y="584"/>
-    <use href="#empty" x="378" y="559"/>
-    <use href="#empty" x="369" y="564"/>
-    <use href="#empty" x="360" y="569"/>
-    <use href="#empty" x="351" y="574"/>
-    <use href="#empty" x="342" y="579"/>
-    <use href="#empty" x="333" y="584"/>
-    <use href="#empty" x="324" y="589"/>
-    <use href="#empty" x="387" y="564"/>
-    <use href="#empty" x="378" y="569"/>
-    <use href="#empty" x="369" y="574"/>
-    <use href="#empty" x="360" y="579"/>
-    <use href="#empty" x="351" y="584"/>
-    <use href="#empty" x="342" y="589"/>
-    <use href="#empty" x="333" y="594"/>
-    <use href="#empty" x="396" y="569"/>
-    <use href="#empty" x="387" y="574"/>
-    <g class="l1" transform="translate(378 578)"><path d="M-9 5V6l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v1l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v1l9-5Z"/></g>
-    <use href="#empty" x="369" y="584"/>
-    <use href="#empty" x="360" y="589"/>
-    <use href="#empty" x="351" y="594"/>
-    <use href="#empty" x="342" y="599"/>
-    <use href="#empty" x="405" y="574"/>
-    <use href="#empty" x="396" y="579"/>
-    <use href="#empty" x="387" y="584"/>
-    <use href="#empty" x="378" y="589"/>
-    <use href="#empty" x="369" y="594"/>
-    <use href="#empty" x="360" y="599"/>
-    <use href="#empty" x="351" y="604"/>
-    <use href="#empty" x="414" y="579"/>
-    <use href="#empty" x="405" y="584"/>
-    <use href="#empty" x="396" y="589"/>
-    <use href="#empty" x="387" y="594"/>
-    <use href="#empty" x="378" y="599"/>
-    <use href="#empty" x="369" y="604"/>
-    <use href="#empty" x="360" y="609"/>
-    <use href="#empty" x="423" y="584"/>
-    <use href="#empty" x="414" y="589"/>
-    <use href="#empty" x="405" y="594"/>
-    <use href="#empty" x="396" y="599"/>
-    <use href="#empty" x="387" y="604"/>
-    <use href="#empty" x="378" y="609"/>
-    <use href="#empty" x="369" y="614"/>
-    <use href="#empty" x="432" y="589"/>
-    <use href="#empty" x="423" y="594"/>
-    <use href="#empty" x="414" y="599"/>
-    <use href="#empty" x="405" y="604"/>
-    <use href="#empty" x="396" y="609"/>
-    <use href="#empty" x="387" y="614"/>
-    <use href="#empty" x="378" y="619"/>
-    <use href="#empty" x="441" y="594"/>
-    <use href="#empty" x="432" y="599"/>
-    <use href="#empty" x="423" y="604"/>
-    <use href="#empty" x="414" y="609"/>
-    <use href="#empty" x="405" y="614"/>
-    <use href="#empty" x="396" y="619"/>
-    <use href="#empty" x="387" y="624"/>
-    <use href="#empty" x="450" y="599"/>
-    <use href="#empty" x="441" y="604"/>
-    <use href="#empty" x="432" y="609"/>
-    <use href="#empty" x="423" y="614"/>
-    <use href="#empty" x="414" y="619"/>
-    <use href="#empty" x="405" y="624"/>
-    <g class="l1" transform="translate(396 628)"><path d="M-9 5V6l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v1l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v1l9-5Z"/></g>
-    <use href="#empty" x="459" y="604"/>
-    <use href="#empty" x="450" y="609"/>
-    <use href="#empty" x="441" y="614"/>
-    <use href="#empty" x="432" y="619"/>
-    <use href="#empty" x="423" y="624"/>
-    <use href="#empty" x="414" y="629"/>
-    <use href="#empty" x="405" y="634"/>
-    <use href="#empty" x="468" y="609"/>
-    <use href="#empty" x="459" y="614"/>
-    <use href="#empty" x="450" y="619"/>
-    <use href="#empty" x="441" y="624"/>
-    <use href="#empty" x="432" y="629"/>
-    <use href="#empty" x="423" y="634"/>
-    <use href="#empty" x="414" y="639"/>
-    <use href="#empty" x="477" y="614"/>
-    <g class="l3" transform="translate(468 602)"><path d="M-9 5V22l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v17l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v17l9-5Z"/></g>
-    <use href="#empty" x="459" y="624"/>
-    <g class="l3" transform="translate(450 612)"><path d="M-9 5V22l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v17l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v17l9-5Z"/></g>
-    <use href="#empty" x="441" y="634"/>
-    <g class="l1" transform="translate(432 638)"><path d="M-9 5V6l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v1l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v1l9-5Z"/></g>
-    <g class="l2" transform="translate(423 635)"><path d="M-9 5V14l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v9l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v9l9-5Z"/></g>
-    <g class="l1" transform="translate(486 613)"><path d="M-9 5V11l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v6l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v6l9-5Z"/></g>
-    <g class="l1" transform="translate(477 620)"><path d="M-9 5V9l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v4l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v4l9-5Z"/></g>
-    <g class="l1" transform="translate(468 626)"><path d="M-9 5V8l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v3l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v3l9-5Z"/></g>
-    <g class="l1" transform="translate(459 631)"><path d="M-9 5V8l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v3l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v3l9-5Z"/></g>
-    <g class="l1" transform="translate(450 638)"><path d="M-9 5V6l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v1l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v1l9-5Z"/></g>
-    <g class="l1" transform="translate(441 640)"><path d="M-9 5V9l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v4l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v4l9-5Z"/></g>
-    <g class="l2" transform="translate(432 634)"><path d="M-9 5V20l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v15l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v15l9-5Z"/></g>
-    <g class="l1" transform="translate(495 618)"><path d="M-9 5V11l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v6l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v6l9-5Z"/></g>
-    <use href="#empty" x="486" y="629"/>
-    <use href="#empty" x="477" y="634"/>
-    <use href="#empty" x="468" y="639"/>
-    <use href="#empty" x="459" y="644"/>
-    <use href="#empty" x="450" y="649"/>
-    <g class="l1" transform="translate(441 653)"><path d="M-9 5V6l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v1l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v1l9-5Z"/></g>
-    <use href="#empty" x="504" y="629"/>
-    <use href="#empty" x="495" y="634"/>
-    <use href="#empty" x="486" y="639"/>
-    <use href="#empty" x="477" y="644"/>
-    <use href="#empty" x="468" y="649"/>
-    <use href="#empty" x="459" y="654"/>
-    <use href="#empty" x="450" y="659"/>
-    <g class="l1" transform="translate(513 628)"><path d="M-9 5V11l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v6l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v6l9-5Z"/></g>
-    <use href="#empty" x="504" y="639"/>
-    <g class="l1" transform="translate(495 643)"><path d="M-9 5V6l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v1l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v1l9-5Z"/></g>
-    <g class="l1" transform="translate(486 645)"><path d="M-9 5V9l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v4l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v4l9-5Z"/></g>
-    <use href="#empty" x="477" y="654"/>
-    <use href="#empty" x="468" y="659"/>
-    <g class="l2" transform="translate(459 652)"><path d="M-9 5V17l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v12l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v12l9-5Z"/></g>
-    <g class="l2" transform="translate(522 629)"><path d="M-9 5V15l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v10l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v10l9-5Z"/></g>
-    <use href="#empty" x="513" y="644"/>
-    <use href="#empty" x="504" y="649"/>
-    <g class="l1" transform="translate(495 653)"><path d="M-9 5V6l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v1l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v1l9-5Z"/></g>
-    <use href="#empty" x="486" y="659"/>
-    <g class="l1" transform="translate(477 661)"><path d="M-9 5V8l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v3l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v3l9-5Z"/></g>
-    <g class="l1" transform="translate(468 666)"><path d="M-9 5V8l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v3l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v3l9-5Z"/></g>
-    <g class="l1" transform="translate(531 640)"><path d="M-9 5V9l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v4l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v4l9-5Z"/></g>
-    <use href="#empty" x="522" y="649"/>
-    <use href="#empty" x="513" y="654"/>
-    <use href="#empty" x="504" y="659"/>
-    <use href="#empty" x="495" y="664"/>
-    <g class="l1" transform="translate(486 668)"><path d="M-9 5V6l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v1l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v1l9-5Z"/></g>
-    <g class="l2" transform="translate(477 658)"><path d="M-9 5V21l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v16l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v16l9-5Z"/></g>
-    <g class="l1" transform="translate(540 645)"><path d="M-9 5V9l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v4l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v4l9-5Z"/></g>
-    <g class="l1" transform="translate(531 653)"><path d="M-9 5V6l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v1l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v1l9-5Z"/></g>
-    <g class="l4" transform="translate(522 627)"><path d="M-9 5V37l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v32l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v32l9-5Z"/></g>
-    <g class="l1" transform="translate(513 660)"><path d="M-9 5V9l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v4l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v4l9-5Z"/></g>
-    <g class="l2" transform="translate(504 656)"><path d="M-9 5V18l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v13l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v13l9-5Z"/></g>
-    <g class="l1" transform="translate(495 667)"><path d="M-9 5V12l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v7l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v7l9-5Z"/></g>
-    <use href="#empty" x="486" y="679"/>
-    <use href="#empty" x="549" y="654"/>
-    <g class="l1" transform="translate(540 652)"><path d="M-9 5V12l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v7l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v7l9-5Z"/></g>
-    <g class="l1" transform="translate(531 657)"><path d="M-9 5V12l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v7l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v7l9-5Z"/></g></g>
-  <text x="575" y="716" text-anchor="end" font-size="13">Public GitHub data · Dec 29, 2026</text>
+  <g transform="translate(24 334.4) scale(1.95)"><g class="l3" transform="translate(63 -17)"><path d="M-9 5V22l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v17l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v17l9-5Z"/></g>
+    <use href="#empty" x="54" y="5"/>
+    <g class="l3" transform="translate(45 -7)"><path d="M-9 5V22l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v17l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v17l9-5Z"/></g>
+    <use href="#empty" x="36" y="15"/>
+    <g class="l1" transform="translate(27 19)"><path d="M-9 5V6l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v1l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v1l9-5Z"/></g>
+    <g class="l2" transform="translate(18 16)"><path d="M-9 5V14l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v9l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v9l9-5Z"/></g>
+    <g class="l1" transform="translate(9 24)"><path d="M-9 5V11l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v6l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v6l9-5Z"/></g>
+    <g class="l1" transform="translate(72 1)"><path d="M-9 5V9l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v4l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v4l9-5Z"/></g>
+    <g class="l1" transform="translate(63 7)"><path d="M-9 5V8l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v3l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v3l9-5Z"/></g>
+    <g class="l1" transform="translate(54 12)"><path d="M-9 5V8l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v3l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v3l9-5Z"/></g>
+    <g class="l1" transform="translate(45 19)"><path d="M-9 5V6l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v1l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v1l9-5Z"/></g>
+    <g class="l1" transform="translate(36 21)"><path d="M-9 5V9l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v4l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v4l9-5Z"/></g>
+    <g class="l2" transform="translate(27 15)"><path d="M-9 5V20l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v15l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v15l9-5Z"/></g>
+    <g class="l1" transform="translate(18 29)"><path d="M-9 5V11l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v6l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v6l9-5Z"/></g>
+    <use href="#empty" x="81" y="10"/>
+    <use href="#empty" x="72" y="15"/>
+    <use href="#empty" x="63" y="20"/>
+    <use href="#empty" x="54" y="25"/>
+    <use href="#empty" x="45" y="30"/>
+    <g class="l1" transform="translate(36 34)"><path d="M-9 5V6l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v1l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v1l9-5Z"/></g>
+    <use href="#empty" x="27" y="40"/>
+    <use href="#empty" x="90" y="15"/>
+    <use href="#empty" x="81" y="20"/>
+    <use href="#empty" x="72" y="25"/>
+    <use href="#empty" x="63" y="30"/>
+    <use href="#empty" x="54" y="35"/>
+    <use href="#empty" x="45" y="40"/>
+    <g class="l1" transform="translate(36 39)"><path d="M-9 5V11l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v6l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v6l9-5Z"/></g>
+    <use href="#empty" x="99" y="20"/>
+    <g class="l1" transform="translate(90 24)"><path d="M-9 5V6l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v1l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v1l9-5Z"/></g>
+    <g class="l1" transform="translate(81 26)"><path d="M-9 5V9l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v4l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v4l9-5Z"/></g>
+    <use href="#empty" x="72" y="35"/>
+    <use href="#empty" x="63" y="40"/>
+    <g class="l2" transform="translate(54 33)"><path d="M-9 5V17l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v12l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v12l9-5Z"/></g>
+    <g class="l2" transform="translate(45 40)"><path d="M-9 5V15l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v10l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v10l9-5Z"/></g>
+    <use href="#empty" x="108" y="25"/>
+    <use href="#empty" x="99" y="30"/>
+    <g class="l1" transform="translate(90 34)"><path d="M-9 5V6l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v1l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v1l9-5Z"/></g>
+    <use href="#empty" x="81" y="40"/>
+    <g class="l1" transform="translate(72 42)"><path d="M-9 5V8l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v3l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v3l9-5Z"/></g>
+    <g class="l1" transform="translate(63 47)"><path d="M-9 5V8l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v3l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v3l9-5Z"/></g>
+    <g class="l1" transform="translate(54 51)"><path d="M-9 5V9l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v4l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v4l9-5Z"/></g>
+    <use href="#empty" x="117" y="30"/>
+    <use href="#empty" x="108" y="35"/>
+    <use href="#empty" x="99" y="40"/>
+    <use href="#empty" x="90" y="45"/>
+    <g class="l1" transform="translate(81 49)"><path d="M-9 5V6l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v1l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v1l9-5Z"/></g>
+    <g class="l2" transform="translate(72 39)"><path d="M-9 5V21l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v16l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v16l9-5Z"/></g>
+    <g class="l1" transform="translate(63 56)"><path d="M-9 5V9l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v4l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v4l9-5Z"/></g>
+    <g class="l1" transform="translate(126 34)"><path d="M-9 5V6l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v1l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v1l9-5Z"/></g>
+    <g class="l4" transform="translate(117 8)"><path d="M-9 5V37l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v32l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v32l9-5Z"/></g>
+    <g class="l1" transform="translate(108 41)"><path d="M-9 5V9l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v4l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v4l9-5Z"/></g>
+    <g class="l2" transform="translate(99 37)"><path d="M-9 5V18l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v13l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v13l9-5Z"/></g>
+    <g class="l1" transform="translate(90 48)"><path d="M-9 5V12l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v7l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v7l9-5Z"/></g>
+    <use href="#empty" x="81" y="60"/>
+    <use href="#empty" x="72" y="65"/>
+    <g class="l1" transform="translate(135 33)"><path d="M-9 5V12l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v7l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v7l9-5Z"/></g>
+    <g class="l1" transform="translate(126 38)"><path d="M-9 5V12l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v7l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v7l9-5Z"/></g></g>
+  <text x="575" y="514" text-anchor="end" font-size="13">Public GitHub data · Dec 29, 2026</text>
 </svg>

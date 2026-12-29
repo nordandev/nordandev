@@ -1,0 +1,13 @@
+<!-- Made by Nordan -->
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="28" role="img" aria-label="Visit website">
+  <title>Visit website</title>
+  <path fill="#1c1917" d="M0 0h68v28H0z"/>
+  <path fill="#2559c9" d="M68 0H150v28H68z"/>
+  <g transform="translate(9 7)" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="7" cy="7" r="6"/><ellipse cx="7" cy="7" rx="2.5" ry="6"/><path d="M1 7h12"/>
+  </g>
+  <g text-anchor="middle" fill="#fff" font-family="Verdana, sans-serif" font-size="10" letter-spacing="1">
+    <text x="45.5" y="18">VISIT</text>
+    <text x="109" y="18" font-weight="700">WEBSITE</text>
+  </g>
+</svg>

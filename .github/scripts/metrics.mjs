@@ -1,5 +1,6 @@
 // Made by Nordan
 import { writeFile } from "node:fs/promises";
+import { setTimeout as delay } from "node:timers/promises";
 
 const login = "nordandev";
 const headers = { "User-Agent": "Nordan-profile" };
@@ -23,9 +24,13 @@ async function count(path) {
 
 async function search(type, query) {
   const q = encodeURIComponent(`${query} is:public`);
-  const result = await (await api(`search/${type}?q=${q}&per_page=1`)).json();
-  if (result.incomplete_results) throw new Error(`Incomplete search for ${query}`);
-  return result.total_count;
+  const sort = type === "commits" ? "&sort=author-date&order=asc" : "";
+  for (const size of [5, 10, 15]) {
+    const result = await (await api(`search/${type}?q=${q}&per_page=${size}${sort}`)).json();
+    if (!result.incomplete_results) return result;
+    await delay(2000);
+  }
+  throw new Error(`Incomplete search for ${query}`);
 }
 
 async function repositories() {
@@ -39,8 +44,9 @@ async function repositories() {
 }
 
 // Use the public calendar so the result matches what visitors see on GitHub.
-async function calendar() {
-  const response = await get(`https://github.com/users/${login}/contributions`, { "Accept-Language": "en" });
+async function calendar(year) {
+  const range = year ? `?from=${year}-01-01&to=${year}-12-31` : "";
+  const response = await get(`https://github.com/users/${login}/contributions${range}`, { "Accept-Language": "en" });
   const html = await response.text();
   const counts = new Map();
   for (const [, id, value] of html.matchAll(/<tool-tip [^>]*for="([^"]+)"[^>]*>\s*(No|[\d,]+) contributions? on /g)) {
@@ -55,14 +61,32 @@ async function calendar() {
   }
   days.sort((a, b) => a.date.localeCompare(b.date));
   const total = days.reduce((sum, day) => sum + day.value, 0);
-  const reported = html.match(/([\d,]+)\s+contributions?\s+in the last year/i)?.[1];
+  const reported = html.match(/([\d,]+)\s+contributions?\s+in (?:the last year|\d{4})/i)?.[1];
   if (days.length < 365 || days.length > 371 || total !== Number(reported?.replaceAll(",", ""))) {
     throw new Error("Incomplete GitHub calendar");
   }
-  return { days, total };
+  return days;
 }
 
-const { days, total } = await calendar();
+async function historySince(first) {
+  const recent = await calendar();
+  const history = [];
+  // GitHub's rolling calendar can overlap the last full calendar year.
+  const end = recent[0].date;
+  for (let year = Number(first.slice(0, 4)); first < end && `${year}-01-01` < end; year++) {
+    const past = await calendar(year);
+    history.push(...past.filter(day => day.date < end));
+  }
+  const days = [...history, ...recent].filter(day => day.date >= first);
+  const expected = (Date.parse(days.at(-1).date) - Date.parse(first)) / 86400000 + 1;
+  if (days.length !== expected || days[0].date !== first) throw new Error("Missing calendar days");
+  return days;
+}
+
+const commits = await search("commits", `author:${login}`);
+const first = commits.items[0].commit.author.date.slice(0, 10);
+const days = await historySince(first);
+const total = days.reduce((sum, day) => sum + day.value, 0);
 const user = await (await api(`users/${login}`)).json();
 const avatar = await get(`https://avatars.githubusercontent.com/u/${user.id}?s=64`);
 const photo = Buffer.from(await avatar.arrayBuffer()).toString("base64");
@@ -71,8 +95,6 @@ const stars = repos.reduce((sum, repo) => sum + repo.stargazers_count, 0);
 const forks = repos.reduce((sum, repo) => sum + repo.forks_count, 0);
 let releases = 0;
 for (const repo of repos) releases += await count(`repos/${repo.full_name}/releases`);
-const starred = await count(`users/${login}/starred`);
-const commits = await search("commits", `author:${login}`);
 const pulls = await search("issues", `author:${login} is:pr`);
 const reviews = await search("issues", `reviewed-by:${login} is:pr`);
 const issues = await search("issues", `author:${login} is:issue`);
@@ -86,16 +108,14 @@ for (const day of days) {
 }
 
 const number = n => n.toLocaleString("en-US");
-const date = (value, day) => new Date(value).toLocaleDateString("en-US", {
-  year: "numeric", month: "short", day, timeZone: "UTC",
+const date = value => new Date(value).toLocaleDateString("en-US", {
+  year: "numeric", month: "short", day: "numeric", timeZone: "UTC",
 });
 const duration = n => `${n} ${n === 1 ? "day" : "days"}`;
 
 const icons = {
   activity: "M1 9h3l3-7 3 12 2-5h3",
-  people: "M8 5a3 3 0 1 1-6 0 3 3 0 1 1 6 0M1 14v-1a4 4 0 0 1 8 0v1M11 2a3 3 0 0 1 0 6m1 2q3 0 3 4",
   repo: "M3 13V3q0-2 2-2h8v13h-2M3 13q0-2 2-2h8M3 13q0 2 2 2h1M6 4v4",
-  star: "M8 1l2.2 4.5 5 .7-3.6 3.5.8 5L8 12.3l-4.4 2.4.8-5L.8 6.2l5-.7z",
   calendar: "M2 3h12v11H2zM5 1v4m6-4v4M2 7h12",
   streak: "M8 1q5 4 5 9a5 5 0 0 1-10 0q0-3 2-5l1 3q3-3 2-7z",
 };
@@ -111,19 +131,23 @@ function group(x, y, icon, title, rows = []) {
 function tile({ level, value }, i) {
   const week = Math.floor(i / 7);
   const row = i % 7;
-  const x = 81 + 9 * (week - row);
-  const y = 394 + 5 * (week + row);
+  const x = 63 + 9 * (week - row);
+  const y = 5 * (week + row);
   if (!value) return `<use href="#empty" x="${x}" y="${y}"/>`;
   const h = Math.round(32 * value / peak);
   return `<g class="l${level}" transform="translate(${x} ${y - h})"><path d="M-9 5V${5 + h}l9 5 9-5V5L0 0Z"/><path fill="#000" opacity=".18" d="M-9 5l9 5v${h}l-9-5Z"/><path fill="#000" opacity=".35" d="M9 5l-9 5v${h}l9-5Z"/></g>`;
 }
 
+const weeks = Math.ceil(days.length / 7);
+const scale = Math.min(1.95, 552 / (9 * (weeks + 7)));
+const top = 272 + 32 * scale;
+const height = Math.ceil(top + 5 * (weeks + 7) * scale + 32);
 const recent = days.slice(-14).map(({ level }, i) =>
   `<rect x="${328 + 18 * i}" y="27" width="14" height="14" rx="3" class="l${level}"/>`);
 const svg = `<!-- Made by Nordan -->
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="725" viewBox="0 0 600 725" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="${height}" viewBox="0 0 600 ${height}" role="img" aria-labelledby="title description">
   <title id="title">Nordan on GitHub</title>
-  <desc id="description">${number(total)} contributions on ${active} days in the last year. The longest streak was ${duration(longest)}.</desc>
+  <desc id="description">${number(total)} contributions on ${active} days since ${date(first)}. The longest streak was ${duration(longest)}.</desc>
   <style>
     svg { font: 16px "Segoe UI", Arial, sans-serif; color: #57606a; fill: currentColor }
     .heading { font-size: 18px; fill: #0969da }
@@ -141,31 +165,25 @@ const svg = `<!-- Made by Nordan -->
   </defs>
   <image x="24" y="17" width="32" height="32" clip-path="url(#avatar)" href="data:image/png;base64,${photo}"/>
   <text x="66" y="41" class="heading name">Nordan</text>
-  <text x="24" y="70">Joined GitHub in ${date(user.created_at)}</text>
+  <text x="24" y="70">First public commit on ${date(first)}</text>
   <g><title>Last 14 days</title>${recent.join("")}</g>
-  <text x="328" y="70">${number(total)} contributions in the last year</text>
+  <text x="328" y="70">${number(total)} contributions over ${duration(days.length)}</text>
   ${group(24, 114, "activity", "Activity", [
-    ["Commits", number(commits)], ["Pull requests opened", number(pulls)],
-    ["Pull requests reviewed", number(reviews)], ["Issues opened", number(issues)],
+    ["Commits", number(commits.total_count)], ["Pull requests opened", number(pulls.total_count)],
+    ["Pull requests reviewed", number(reviews.total_count)], ["Issues opened", number(issues.total_count)],
   ])}
-  ${group(328, 114, "people", "Community", [
-    ["Followers", number(user.followers)], ["Following", number(user.following)],
-    ["Repositories starred", number(starred)], ["Public gists", number(user.public_gists)],
-  ])}
-  ${group(24, 250, "repo", "Repositories", [
+  ${group(328, 114, "repo", "Repositories", [
     ["Public repositories", number(repos.length)], ["Releases", number(releases)],
-  ])}
-  ${group(328, 250, "star", "Project stats", [
     ["Stars", number(stars)], ["Forks", number(forks)],
   ])}
-  ${group(24, 351, "calendar", "Contribution calendar")}
-  ${group(328, 351, "streak", "Daily activity", [
+  ${group(24, 251, "calendar", "Contribution calendar")}
+  ${group(328, 251, "streak", "Daily activity", [
     ["Current streak", duration(streak)], ["Longest streak", duration(longest)],
     ["Active days", number(active)], ["Most in a day", number(peak)],
     ["Daily average", (total / days.length).toFixed(2)],
   ])}
-  <g>${days.map(tile).join("\n    ")}</g>
-  <text x="575" y="716" text-anchor="end" font-size="13">Public GitHub data · ${date(days.at(-1).date, "numeric")}</text>
+  <g transform="translate(24 ${top}) scale(${scale})">${days.map(tile).join("\n    ")}</g>
+  <text x="575" y="${height - 9}" text-anchor="end" font-size="13">Public GitHub data · ${date(days.at(-1).date)}</text>
 </svg>
 `;
 await writeFile(new URL("../../assets/github-metrics.svg", import.meta.url), svg);

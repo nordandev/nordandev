@@ -5,10 +5,10 @@
 <p align="center">We build open-source apps in Rust and Swift.</p>
 
 <p align="center">
-  <a href="https://windowcraft.dev/">Website</a> ·
-  <a href="https://windowcraft.dev/downloads/">Downloads</a> ·
-  <a href="https://windowcraft.dev/docs/">Guides</a> ·
-  <a href="https://windowcraft.dev/#support">Support</a>
+  <a href="https://windowcraft.dev/"><img src="assets/website.svg" alt="Visit website"></a>
+  <a href="https://windowcraft.dev/downloads/"><img src="assets/downloads.svg" alt="Download apps"></a>
+  <a href="https://windowcraft.dev/docs/"><img src="assets/guides.svg" alt="Read guides"></a>
+  <a href="https://windowcraft.dev/#support"><img src="assets/support.svg" alt="Get support"></a>
 </p>
 
 ## Desktop apps
@@ -63,5 +63,5 @@
 ## GitHub metrics
 
 <p align="center">
-  <img src="assets/github-metrics.svg" alt="Nordan's public GitHub activity, repositories and contribution calendar for the past year" width="600">
+  <img src="assets/github-metrics.svg" alt="Nordan's GitHub activity, repositories and contribution calendar since the first public commit" width="600">
 </p>

@@ -1,0 +1,13 @@
+<!-- Made by Nordan -->
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="28" role="img" aria-label="Download apps">
+  <title>Download apps</title>
+  <path fill="#1c1917" d="M0 0h101v28H0z"/>
+  <path fill="#087846" d="M101 0H150v28H101z"/>
+  <g transform="translate(9 7)" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 1v8m-3.5-3.5L7 9l3.5-3.5M1 9v3.5h12V9"/>
+  </g>
+  <g text-anchor="middle" fill="#fff" font-family="Verdana, sans-serif" font-size="10" letter-spacing="1">
+    <text x="62" y="18">DOWNLOAD</text>
+    <text x="125.5" y="18" font-weight="700">APPS</text>
+  </g>
+</svg>
