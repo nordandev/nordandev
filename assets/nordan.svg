@@ -1,0 +1,26 @@
+<!-- Made by Nordan -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="180" viewBox="0 0 1080 180" role="img" aria-labelledby="name">
+  <title id="name">Nordan</title>
+  <defs>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse" y="18">
+      <path d="M36 0H0V36" fill="none" stroke="#a7c7fc" stroke-opacity=".12"/>
+    </pattern>
+    <linearGradient id="fade" gradientUnits="userSpaceOnUse" x2="324">
+      <stop stop-color="#a7c7fc" stop-opacity="0"/>
+      <stop offset="1" stop-color="#a7c7fc"/>
+    </linearGradient>
+    <g id="ruler">
+      <path stroke="url(#fade)" stroke-width="2" d="M0 90h324"/>
+      <path stroke="#a7c7fc" stroke-width="2" d="M36 83v14m36-14v14m36-14v14m36-21v28m36-21v14m36-14v14m36-14v14m36-21v28" opacity=".55"/>
+      <circle cx="324" cy="90" r="5" fill="#a7c7fc"/>
+    </g>
+  </defs>
+  <rect width="1080" height="180" rx="18" fill="#0a0b0d"/>
+  <rect width="1080" height="180" rx="18" fill="url(#grid)"/>
+  <use href="#ruler"/>
+  <use href="#ruler" transform="translate(1080 0) scale(-1 1)"/>
+  <svg x="376" y="54" width="70" height="72" viewBox="504 478 989 1020">
+    <path fill="#fff" d="M505.3 478.2H749.1L1411.7 1323.1 1230.3 1010.6V478.2H1491.1V1497.5H1237.0L505.3 560.2ZM505.3 589.4L763.6 969.8V1497.5H505.3Z"/>
+  </svg>
+  <text x="466" y="116" fill="#f6f5f2" font-family="Segoe UI, Arial, sans-serif" font-size="76" font-weight="700" letter-spacing="-4">Nordan</text>
+</svg>
