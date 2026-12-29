@@ -1,0 +1,15 @@
+<!-- Made by Nordan -->
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="34" viewBox="-5 -3 160 34" role="img" aria-label="Join Discord">
+  <title>Join Discord</title>
+  <path fill="#1c1917" d="M0 0h66v28H0z"/>
+  <path fill="#5865f2" d="M66 0H150v28H66z"/>
+  <g transform="translate(9 8)" fill="#fff">
+    <path d="M3 1 6 0l.6 1.2h2.8L10 0l3 1q2.7 4 3 9l-4.2 2-1.1-1.8 1.8-1Q8 11 3.5 9.2l1.8 1L4.2 12 0 10Q.3 5 3 1Z"/>
+    <ellipse cx="5.4" cy="6.1" rx="1.35" ry="1.65" fill="#1c1917"/>
+    <ellipse cx="10.6" cy="6.1" rx="1.35" ry="1.65" fill="#1c1917"/>
+  </g>
+  <g text-anchor="middle" fill="#fff" font-family="Verdana, sans-serif" font-size="10" letter-spacing="1">
+    <text x="45.5" y="18">JOIN</text>
+    <text x="108" y="18" font-weight="700">DISCORD</text>
+  </g>
+</svg>

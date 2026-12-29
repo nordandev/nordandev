@@ -1,26 +1,22 @@
 <!-- Made by Nordan -->
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="180" viewBox="0 0 1080 180" role="img" aria-labelledby="name">
-  <title id="name">Nordan</title>
-  <defs>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse" y="18">
-      <path d="M36 0H0V36" fill="none" stroke="#a7c7fc" stroke-opacity=".12"/>
-    </pattern>
-    <linearGradient id="fade" gradientUnits="userSpaceOnUse" x2="324">
-      <stop stop-color="#a7c7fc" stop-opacity="0"/>
-      <stop offset="1" stop-color="#a7c7fc"/>
-    </linearGradient>
-    <g id="ruler">
-      <path stroke="url(#fade)" stroke-width="2" d="M0 90h324"/>
-      <path stroke="#a7c7fc" stroke-width="2" d="M36 83v14m36-14v14m36-14v14m36-21v28m36-21v14m36-14v14m36-14v14m36-21v28" opacity=".55"/>
-      <circle cx="324" cy="90" r="5" fill="#a7c7fc"/>
-    </g>
-  </defs>
-  <rect width="1080" height="180" rx="18" fill="#0a0b0d"/>
-  <rect width="1080" height="180" rx="18" fill="url(#grid)"/>
-  <use href="#ruler"/>
-  <use href="#ruler" transform="translate(1080 0) scale(-1 1)"/>
-  <svg x="376" y="54" width="70" height="72" viewBox="504 478 989 1020">
-    <path fill="#fff" d="M505.3 478.2H749.1L1411.7 1323.1 1230.3 1010.6V478.2H1491.1V1497.5H1237.0L505.3 560.2ZM505.3 589.4L763.6 969.8V1497.5H505.3Z"/>
-  </svg>
-  <text x="466" y="116" fill="#f6f5f2" font-family="Segoe UI, Arial, sans-serif" font-size="76" font-weight="700" letter-spacing="-4">Nordan</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="90" viewBox="0 0 6000 1228" role="img" aria-labelledby="name">
+  <title id="name">\nordandev</title>
+  <!-- JetBrainsMono NF Bold -->
+  <style>
+    @media (prefers-color-scheme: light) {
+      path { stroke: #24292f; stroke-width: 46; stroke-linejoin: round; paint-order: stroke fill }
+    }
+  </style>
+  <g fill="#fff" transform="translate(0 974) scale(1 -1)">
+    <path transform="translate(0 0)" d="M409 -110L60 830L190 830L539 -110Z"/>
+    <path transform="translate(600 0)" d="M77 0L77 550L199 550L199 447Q209 499 248 529.5Q287 560 347 560Q428 560 476.5 506Q525 452 525 361L525 0L400 0L400 346Q400 397 373.5 424.5Q347 452 302 452Q255 452 228.5 424Q202 396 202 344L202 0Z"/>
+    <path transform="translate(1200 0)" d="M300 -9Q194 -9 132 50.5Q70 110 70 211L70 339Q70 441 132 500Q194 559 300 559Q406 559 468 500Q530 441 530 339L530 211Q530 110 468 50.5Q406 -9 300 -9ZM300 100Q350 100 377.5 127.5Q405 155 405 207L405 343Q405 395 377.5 422.5Q350 450 300 450Q250 450 222.5 422.5Q195 395 195 343L195 207Q195 155 222.5 127.5Q250 100 300 100Z"/>
+    <path transform="translate(1800 0)" d="M97 0L97 550L219 550L219 443Q229 497 268.5 528.5Q308 560 371 560Q455 560 502 506Q549 452 549 355L549 303L424 303L424 349Q424 399 398 425.5Q372 452 324 452Q274 452 248 422Q222 392 222 337L222 0Z"/>
+    <path transform="translate(2400 0)" d="M250 -10Q170 -10 120.5 47Q71 104 71 200L71 349Q71 446 120 503Q169 560 250 560Q307 560 346.5 531Q386 502 402 450L398 576L398 730L523 730L523 0L401 0L401 100Q386 48 347 19Q308 -10 250 -10ZM297 98Q345 98 371.5 127Q398 156 398 209L398 341Q398 394 371.5 423Q345 452 297 452Q249 452 222.5 426Q196 400 196 346L196 204Q196 150 222.5 124Q249 98 297 98Z"/>
+    <path transform="translate(3000 0)" d="M239 -10Q155 -10 106.5 37.5Q58 85 58 162Q58 242 113 289.5Q168 337 264 337L398 337L398 376Q398 459 301 459Q257 459 231 442Q205 425 202 394L82 394Q86 468 144.5 514Q203 560 302 560Q407 560 465 511Q523 462 523 373L523 0L401 0L401 103Q394 50 351 20Q308 -10 239 -10ZM279 92Q334 92 366 119Q398 146 398 191L398 256L270 256Q229 256 205 233Q181 210 181 174Q181 137 206.5 114.5Q232 92 279 92Z"/>
+    <path transform="translate(3600 0)" d="M77 0L77 550L199 550L199 447Q209 499 248 529.5Q287 560 347 560Q428 560 476.5 506Q525 452 525 361L525 0L400 0L400 346Q400 397 373.5 424.5Q347 452 302 452Q255 452 228.5 424Q202 396 202 344L202 0Z"/>
+    <path transform="translate(4200 0)" d="M250 -10Q170 -10 120.5 47Q71 104 71 200L71 349Q71 446 120 503Q169 560 250 560Q307 560 346.5 531Q386 502 402 450L398 576L398 730L523 730L523 0L401 0L401 100Q386 48 347 19Q308 -10 250 -10ZM297 98Q345 98 371.5 127Q398 156 398 209L398 341Q398 394 371.5 423Q345 452 297 452Q249 452 222.5 426Q196 400 196 346L196 204Q196 150 222.5 124Q249 98 297 98Z"/>
+    <path transform="translate(4800 0)" d="M301 -10Q231 -10 179 17Q127 44 98.5 93.5Q70 143 70 210L70 340Q70 407 98.5 456.5Q127 506 179 533Q231 560 301 560Q370 560 421.5 533Q473 506 501.5 457.5Q530 409 530 344L530 244L190 244L190 206Q190 150 219 121.5Q248 93 301 93Q340 93 367.5 106.5Q395 120 400 146L524 146Q511 75 450 32.5Q389 -10 301 -10ZM190 344L190 325L410 326L410 345Q410 402 382 433Q354 464 301 464Q246 464 218 432.5Q190 401 190 344Z"/>
+    <path transform="translate(5400 0)" d="M221 0L36 550L167 550L273 216Q283 186 290.5 155.5Q298 125 301 103Q305 125 311.5 155.5Q318 186 327 215L432 550L564 550L380 0Z"/>
+  </g>
 </svg>

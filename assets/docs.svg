@@ -1,6 +1,6 @@
 <!-- Made by Nordan -->
-<svg xmlns="http://www.w3.org/2000/svg" width="150" height="28" role="img" aria-label="Read guides">
-  <title>Read guides</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="34" viewBox="-5 -3 160 34" role="img" aria-label="Read docs">
+  <title>Read docs</title>
   <path fill="#1c1917" d="M0 0h70v28H0z"/>
   <path fill="#7241c2" d="M70 0H150v28H70z"/>
   <g transform="translate(9 7)" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
@@ -8,6 +8,6 @@
   </g>
   <g text-anchor="middle" fill="#fff" font-family="Verdana, sans-serif" font-size="10" letter-spacing="1">
     <text x="46.5" y="18">READ</text>
-    <text x="110" y="18" font-weight="700">GUIDES</text>
+    <text x="110" y="18" font-weight="700">DOCS</text>
   </g>
 </svg>

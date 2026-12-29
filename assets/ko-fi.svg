@@ -1,0 +1,14 @@
+<!-- Made by Nordan -->
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="34" viewBox="-5 -3 160 34" role="img" aria-label="Support Nordan on Ko-fi">
+  <title>Support Nordan on Ko-fi</title>
+  <path fill="#1c1917" d="M0 0h90v28H0z"/>
+  <path fill="#00759a" d="M90 0H150v28H90z"/>
+  <g transform="translate(9 8)" fill="#fff">
+    <path fill-rule="evenodd" d="M0 1h12a4 4 0 0 1 0 8h-1q0 3-3 3H3q-3 0-3-3ZM11 3v4h1a2 2 0 0 0 0-4Z"/>
+    <path fill="#ff5e5b" d="M5.5 4C3 1.4 0 5 5.5 9 11 5 8 1.4 5.5 4Z"/>
+  </g>
+  <g text-anchor="middle" fill="#fff" font-family="Verdana, sans-serif" font-size="10" letter-spacing="1">
+    <text x="57.5" y="18">SUPPORT</text>
+    <text x="120" y="18" font-weight="700">KO-FI</text>
+  </g>
+</svg>
