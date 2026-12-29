@@ -1,0 +1,45 @@
+# Made by Nordan
+name: GitHub metrics
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/scripts/metrics.mjs
+      - .github/workflows/metrics.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-metrics
+  cancel-in-progress: false
+
+jobs:
+  metrics:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Render public activity
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node .github/scripts/metrics.mjs
+
+      - name: Update the graphic if it changed
+        if: github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          file=assets/github-metrics.svg
+          if git diff --quiet -- "$file"; then exit 0; fi
+          base64 --wrap=0 "$file" | gh api --method PUT "repos/$GITHUB_REPOSITORY/contents/$file" \
+            -f branch=main -f message="Update GitHub metrics" \
+            -f sha="$(git rev-parse "HEAD:$file")" -F content=@- --silent

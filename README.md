@@ -60,6 +60,8 @@
   </tr>
 </table>
 
-## WindowCraft extensions
+## GitHub metrics
 
-[Install extensions](https://windowcraft.dev/docs/windowcraft/extensions/) to convert files or remove GPS coordinates from photos. Each extension is a separate Rust program in [WindowCraftExtensions](https://github.com/nordandev/WindowCraftExtensions).
+<p align="center">
+  <img src="assets/github-metrics.svg" alt="Nordan's public GitHub activity, repositories and contribution calendar for the past year" width="600">
+</p>
